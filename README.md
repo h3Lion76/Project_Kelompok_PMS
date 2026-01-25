@@ -1,6 +1,6 @@
 **Project_Kelompok_PMS**
 
-Project Membuat Aplikasi PMS (Property Management System)
+Project Membuat Aplikasi PMS (Property Management System) Reservasi Hotel
 
 Kelompok 6 :
 1. Jonathan Fransthein Onggeleng (2023240045)
