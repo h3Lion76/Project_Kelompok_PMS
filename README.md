@@ -9,3 +9,23 @@ Kelompok 6 :
 4. Muhamad Sandi Al Fatih (2023240046)
 5. Dimas Prabaswara (2023240051)
 6. Delvira Nayla Hardiana (2023240055)
+
+Dengan fitur-fitur :
+
+* Homepage
+
+* Login/Register
+
+* Dashboard
+
+* Detail jadwal
+
+* Filter Hotel (Harga, Rating, Fasilitas)
+
+* Detail Properti
+
+* Pilihan Kamar
+
+* Riwayat Pemesanan
+
+* Ulasan & Rating Pengguna
